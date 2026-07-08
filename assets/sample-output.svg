@@ -1,0 +1,59 @@
+<svg viewBox="0 0 960 420" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="960" height="420" fill="#ffffff" rx="12"/>
+
+  <!-- Left panel: API response -->
+  <rect x="24" y="24" width="440" height="372" rx="10" fill="#f6f7fb" stroke="#e2e4ec" stroke-width="1.5"/>
+  <text x="48" y="58" font-size="13" font-weight="700" fill="#5b5fc7" letter-spacing="0.5">POST /agent RESPONSE</text>
+
+  <text x="48" y="88" font-size="12" fill="#8a8fa3">"plan": {</text>
+  <text x="48" y="108" font-size="12" fill="#8a8fa3">&#160;&#160;"tasks": [</text>
+
+  <rect x="60" y="120" width="392" height="58" rx="6" fill="#ffffff" stroke="#dfe2ec"/>
+  <text x="72" y="138" font-size="12" font-weight="600" fill="#2b2d42">Executive Summary</text>
+  <text x="72" y="156" font-size="11" fill="#767a92">target_section: "Introduction"</text>
+
+  <rect x="60" y="184" width="392" height="58" rx="6" fill="#ffffff" stroke="#dfe2ec"/>
+  <text x="72" y="202" font-size="12" font-weight="600" fill="#2b2d42">Migration Plan and Timeline</text>
+  <text x="72" y="220" font-size="11" fill="#767a92">target_section: "Methodology"</text>
+
+  <rect x="60" y="248" width="392" height="58" rx="6" fill="#ffffff" stroke="#dfe2ec"/>
+  <text x="72" y="266" font-size="12" font-weight="600" fill="#2b2d42">Budget and Risk Assessment</text>
+  <text x="72" y="284" font-size="11" fill="#767a92">target_section: "Budget"</text>
+
+  <text x="48" y="330" font-size="12" fill="#8a8fa3">&#160;&#160;]</text>
+  <text x="48" y="348" font-size="12" fill="#8a8fa3">},</text>
+  <text x="48" y="368" font-size="12" fill="#8a8fa3">"docx_path": "output/proposal.docx"</text>
+
+  <!-- Arrow -->
+  <path d="M 476 210 L 512 210" stroke="#5b5fc7" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L6,3 z" fill="#5b5fc7"/>
+    </marker>
+  </defs>
+
+  <!-- Right panel: generated docx -->
+  <rect x="524" y="24" width="412" height="372" rx="10" fill="#ffffff" stroke="#e2e4ec" stroke-width="1.5"/>
+  <text x="548" y="58" font-size="13" font-weight="700" fill="#2b2d42" letter-spacing="0.5">GENERATED .DOCX</text>
+
+  <text x="548" y="92" font-size="16" font-weight="700" fill="#1b1c2b">Wiki Migration Proposal</text>
+  <line x1="548" y1="102" x2="912" y2="102" stroke="#2b2d42" stroke-width="1.5"/>
+
+  <text x="548" y="130" font-size="13" font-weight="700" fill="#5b5fc7">Introduction</text>
+  <line x1="548" y1="142" x2="900" y2="142" stroke="#e5e7f0" stroke-width="6"/>
+  <line x1="548" y1="154" x2="880" y2="154" stroke="#e5e7f0" stroke-width="6"/>
+  <line x1="548" y1="166" x2="860" y2="166" stroke="#e5e7f0" stroke-width="6"/>
+
+  <text x="548" y="196" font-size="13" font-weight="700" fill="#5b5fc7">Methodology</text>
+  <line x1="548" y1="208" x2="900" y2="208" stroke="#e5e7f0" stroke-width="6"/>
+  <line x1="548" y1="220" x2="870" y2="220" stroke="#e5e7f0" stroke-width="6"/>
+  <line x1="548" y1="232" x2="890" y2="232" stroke="#e5e7f0" stroke-width="6"/>
+
+  <text x="548" y="262" font-size="13" font-weight="700" fill="#5b5fc7">Budget</text>
+  <line x1="548" y1="274" x2="900" y2="274" stroke="#e5e7f0" stroke-width="6"/>
+  <line x1="548" y1="286" x2="850" y2="286" stroke="#e5e7f0" stroke-width="6"/>
+  <line x1="548" y1="298" x2="880" y2="298" stroke="#e5e7f0" stroke-width="6"/>
+
+  <rect x="548" y="330" width="150" height="26" rx="13" fill="#eef0fb"/>
+  <text x="623" y="347" font-size="11" font-weight="600" fill="#5b5fc7" text-anchor="middle">headings + paragraphs</text>
+</svg>

@@ -5,14 +5,20 @@ from executor import execute_plan
 from models import AgentRequest, AgentResponse
 from planner import generate_plan
 
-app = FastAPI(title="Fluid AI Document Agent")
+app = FastAPI(title="Autonomous DocGen Agent")
+
+
+def _truncate_title(text: str, limit: int = 60) -> str:
+    if len(text) <= limit:
+        return text
+    return text[:limit].rsplit(" ", 1)[0] + "..."
 
 
 @app.post("/agent", response_model=AgentResponse)
 def run_agent(req: AgentRequest) -> AgentResponse:
     plan = generate_plan(req.request)
     sections = execute_plan(plan, req.request)
-    title = req.request.strip().splitlines()[0][:60] or "Generated Document"
+    title = _truncate_title(req.request.strip().splitlines()[0]) or "Generated Document"
     docx_path = build_document(sections, title=title)
 
     section_titles = ", ".join(s.title for s in sections)
