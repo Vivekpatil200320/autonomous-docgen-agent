@@ -14,7 +14,7 @@ jobs:
       # so the app can be imported in CI without a real key. Never a real secret.
       GROQ_API_KEY: "ci-placeholder"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Set up Python
         uses: actions/setup-python@v5
